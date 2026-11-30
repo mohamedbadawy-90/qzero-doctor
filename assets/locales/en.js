@@ -266,6 +266,7 @@ window.QZ_I18N.en = {
  "pal.graphite": "Graphite",
  "pal.ocean": "Ocean",
  "pal.rose": "Rose",
+ "pal.royal": "Royal",
  "pal.sunset": "Sunset",
  "pal.violet": "Violet",
  "pf.acc": "Full access · this visit only",

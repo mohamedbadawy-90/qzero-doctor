@@ -266,6 +266,7 @@ window.QZ_I18N.ar = {
  "pal.graphite": "رمادي هادي",
  "pal.ocean": "أزرق المحيط",
  "pal.rose": "وردي",
+ "pal.royal": "أزرق ملكي",
  "pal.sunset": "برتقالي",
  "pal.violet": "بنفسجي",
  "pf.acc": "صلاحية كاملة · الزيارة دي بس",
